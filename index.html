@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Akram & Co. — End-to-end project management for your home.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+  (function(){
+    var saved = localStorage.getItem('hc-theme');
+    var sys = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', saved || sys);
+  })();
+</script>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo"><span class="logo-mark"></span> Akram &amp; Co.</a>
+    <div class="nav-links">
+      <a href="#how">How it works</a>
+      <a href="#services">Services</a>
+      <a href="#scope">Single project or full</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#consult" class="nav-cta">Free consult</a>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<section class="hero" id="heroSection">
+  <div class="hero-layout">
+    <div class="hero-inner">
+      <h1>End-to-end <span class="grad">Project Management</span><br>for your home.</h1>
+      <p class="hero-sub">One firm, one point of contact, one clear plan. We manage roofing, renovations, real estate, and everything in between — so you don't have to coordinate four contractors and hope it works.</p>
+      <div class="hero-actions">
+        <a href="#consult" class="btn btn-primary">Book a free consultation</a>
+        <a href="#how" class="btn btn-secondary">How it works</a>
+      </div>
+    </div>
+    <div class="hero-compare" id="heroCompareSlider">
+      <div class="hero-compare-before">
+        <img src="assets/3DHM-ADS-3.webp" alt="" aria-hidden="true">
+      </div>
+      <div class="hero-compare-after" id="heroCompareAfter">
+        <img src="assets/3DHM-ADS-4.webp" alt="" aria-hidden="true">
+      </div>
+      <div class="hero-compare-handle" id="heroCompareHandle">
+        <div class="hero-compare-bar"></div>
+        <div class="hero-compare-knob"></div>
+        <div class="hero-compare-bar"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS BAR -->
+<div class="creds">
+  <div class="creds-inner">
+    <div class="cred">
+      <svg class="cred-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+      </svg>
+      Licensed Civil Engineer
+    </div>
+    <div class="cred">
+      <svg class="cred-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+        <polyline points="9 22 9 12 15 12 15 22"/>
+      </svg>
+      Texas Real Estate Agent
+    </div>
+    <div class="cred">
+      <svg class="cred-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+        <path d="M2 17l10 5 10-5"/>
+        <path d="M2 12l10 5 10-5"/>
+      </svg>
+      In-House Architecture Studio
+    </div>
+    <div class="cred">
+      <svg class="cred-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+      </svg>
+      Licensed Contractor
+    </div>
+  </div>
+</div>
+
+<!-- WHY US -->
+<section class="section">
+  <div class="section-inner">
+    <div class="section-eyebrow">Why us</div>
+    <h2 class="section-title">A general contractor with the credentials of a firm.</h2>
+    <p class="section-subtitle">Most contractors do the work. We run the project — every step, every trade, every approval — so you have one person to call and one plan to follow.</p>
+
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 7v5l3 3"/>
+          </svg>
+        </div>
+        <h3>One point of contact</h3>
+        <p>You talk to us. We talk to the architects, engineers, sub-trades, inspectors, adjusters, and title company. Your phone stops ringing.</p>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 12 L11 14 L15 9"/>
+            <rect x="3" y="3" width="18" height="18" rx="2"/>
+          </svg>
+        </div>
+        <h3>One scope, one bill</h3>
+        <p>Comprehensive proposals with phase-level pricing — no separate invoices from five different vendors. Predictable from start to finish.</p>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+            <polyline points="9 22 9 12 15 12 15 22"/>
+          </svg>
+        </div>
+        <h3>Engineering-grade rigor</h3>
+        <p>Run by a licensed civil engineer. Every project gets a real technical eye on structure, drainage, and code — not just a quick estimate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR WORK -->
+<section class="section alt" id="transform">
+  <div class="section-inner">
+    <div class="section-eyebrow">Our work</div>
+    <h2 class="section-title">Design, built, and sold.</h2>
+    <p class="section-subtitle">1842 Maple Ave, North Richland Hills — full renovation and listing managed end-to-end. Drag to compare.</p>
+
+    <div class="compare-slider" id="compareSlider">
+      <div class="compare-before">
+        <img src="assets/3DHM-ADS-3.webp" alt="Before renovation" draggable="false">
+        <span class="compare-label">Before</span>
+      </div>
+      <div class="compare-after" id="compareAfter">
+        <img src="assets/3DHM-ADS-4.webp" alt="After renovation" draggable="false">
+        <span class="compare-label compare-label-after">After</span>
+      </div>
+      <div class="compare-handle" id="compareHandle">
+        <div class="compare-bar"></div>
+        <div class="compare-knob">Drag</div>
+        <div class="compare-bar"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section" id="how">
+  <div class="section-inner">
+    <div class="section-eyebrow">How it works</div>
+    <h2 class="section-title">From first call to final closing.</h2>
+    <p class="section-subtitle">Whether your project is a single roof repair or a full renovation and home sale, the process is the same. Clear, accountable, on schedule.</p>
+
+    <div class="process-list">
+      <div class="process-row">
+        <div class="process-num">01</div>
+        <div class="process-content">
+          <h4>Free consultation &amp; walkthrough</h4>
+          <p>We come to your home, listen to what you need, and assess the property — including a real engineering opinion on anything structural. No fee, no obligation.</p>
+        </div>
+      </div>
+      <div class="process-row">
+        <div class="process-num">02</div>
+        <div class="process-content">
+          <h4>Clear written proposal</h4>
+          <p>One document, one firm, one comprehensive price. Phase-by-phase scope so you know exactly what you're getting and when.</p>
+        </div>
+      </div>
+      <div class="process-row">
+        <div class="process-num">03</div>
+        <div class="process-content">
+          <h4>Design &amp; permits handled in-house</h4>
+          <p>If your project needs drawings, structural review, or city permits, our architecture studio and engineering team handle it all. No outside coordination required.</p>
+        </div>
+      </div>
+      <div class="process-row">
+        <div class="process-num">04</div>
+        <div class="process-content">
+          <h4>Construction managed end-to-end</h4>
+          <p>We bring in the right trades, schedule them, supervise the work, run quality checks, and handle inspections. You get progress updates, not problems to solve.</p>
+        </div>
+      </div>
+      <div class="process-row">
+        <div class="process-num">05</div>
+        <div class="process-content">
+          <h4>Listing &amp; closing — if you're selling</h4>
+          <p>If your project ends with a home sale, we list it, stage it, market it, negotiate, and walk you to closing. The same firm that built it sells it.</p>
+        </div>
+      </div>
+      <div class="process-row">
+        <div class="process-num">06</div>
+        <div class="process-content">
+          <h4>Post-closing tax strategy — if you're buying</h4>
+          <p>We file your homestead and applicable exemptions, then represent you in annual property tax protests. With our engineering credentials behind your case, we can argue condition and structural factors most consultants can't — and lower your tax bill year after year.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="section-inner">
+    <div class="section-eyebrow">What we manage</div>
+    <h2 class="section-title">One company. End to end service.</h2>
+    <p class="section-subtitle">Construction, real estate, and financial — we handle all three so nothing falls through the cracks between contractors, agents, and adjusters.</p>
+
+    <div class="services-categories">
+
+      <div class="service-cat">
+        <div class="service-cat-label">
+          <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 9 L7 4 L12 9"/><path d="M2 12 L12 12"/>
+          </svg>
+          Construction &amp; Repair
+        </div>
+        <h3>Build, fix, and renovate.</h3>
+        <p>From a roof replacement to a full custom build — we manage every trade and every permit so you don't have to.</p>
+        <div class="service-cat-divider"></div>
+        <ul class="service-cat-list">
+          <li><div><div class="service-cat-item-name">Roofing</div><div class="service-cat-item-desc">Repairs, replacements, and new installs managed from inspection to final cleanup.</div></div></li>
+          <li><div><div class="service-cat-item-name">Foundation &amp; Structural</div><div class="service-cat-item-desc">Engineering inspections, second opinions on foundation quotes, and drainage diagnosis.</div></div></li>
+          <li><div><div class="service-cat-item-name">Renovations &amp; Remodels</div><div class="service-cat-item-desc">Kitchens, baths, additions, full home refreshes — design, build, and finish.</div></div></li>
+          <li><div><div class="service-cat-item-name">Architecture &amp; Design</div><div class="service-cat-item-desc">Stamped drawings, additions, ADUs, and custom layouts via our partner studio.</div></div></li>
+          <li><div><div class="service-cat-item-name">Custom &amp; Spec Builds</div><div class="service-cat-item-desc">Ground-up custom homes and spec projects — design, engineer, build, sell.</div></div></li>
+          <li><div><div class="service-cat-item-name">Permitting &amp; Compliance</div><div class="service-cat-item-desc">Drawings, submittals, and code review from concept to permit-ready.</div></div></li>
+        </ul>
+      </div>
+
+      <div class="service-cat">
+        <div class="service-cat-label">
+          <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 6 L7 2 L12 6 V12 H2 Z"/><path d="M5 12 V8 H9 V12"/>
+          </svg>
+          Real Estate
+        </div>
+        <h3>Buy, sell, and evaluate.</h3>
+        <p>Licensed in-house Realtor — no referral hand-offs. We know what the property will cost to fix before the deal closes.</p>
+        <div class="service-cat-divider"></div>
+        <ul class="service-cat-list">
+          <li><div><div class="service-cat-item-name">Home Sales</div><div class="service-cat-item-desc">Listing prep, staging, pricing strategy, and closing — handled by our in-house Texas Realtor.</div></div></li>
+          <li><div><div class="service-cat-item-name">Buyer Representation</div><div class="service-cat-item-desc">We represent buyers and evaluate renovation potential before you make an offer.</div></div></li>
+          <li><div><div class="service-cat-item-name">Pre-Purchase Inspections</div><div class="service-cat-item-desc">Engineering walkthroughs and cost-to-repair estimates before any offer is made.</div></div></li>
+        </ul>
+      </div>
+
+      <div class="service-cat">
+        <div class="service-cat-label">
+          <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="7" cy="7" r="5"/><path d="M7 4.5 V7 L9 8.5"/>
+          </svg>
+          Financial &amp; Claims
+        </div>
+        <h3>Protect and recover your money.</h3>
+        <p>Storm damage documentation, adjuster negotiations, and property tax protests — we handle the paperwork and the fight.</p>
+        <div class="service-cat-divider"></div>
+        <ul class="service-cat-list">
+          <li><div><div class="service-cat-item-name">Insurance Claims</div><div class="service-cat-item-desc">We document storm and hail damage, work directly with your adjuster, and manage the approved repair scope end-to-end.</div></div></li>
+          <li><div><div class="service-cat-item-name">Property Tax Strategy</div><div class="service-cat-item-desc">Homestead filing, exemption review, and annual appraisal protests — we fight your assessment and lower your bill.</div></div></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SCOPE -->
+<section class="section alt" id="scope">
+  <div class="section-inner">
+    <div class="section-eyebrow">Engagement options</div>
+    <h2 class="section-title">Hire us for one thing, or the whole project.</h2>
+    <p class="section-subtitle">No bundling required. Pick what fits.</p>
+
+    <div class="scope-grid">
+      <div class="scope-card">
+        <span class="scope-tag">Single service</span>
+        <h3>One project, one trade.</h3>
+        <p>You need a roof replaced, a kitchen renovated, a foundation looked at, or a home listed. We handle that one thing — at the same managed-firm standard.</p>
+        <ul class="scope-list">
+          <li><span class="check">✓</span><span>Free consultation &amp; walkthrough</span></li>
+          <li><span class="check">✓</span><span>Clear written proposal, comprehensive price</span></li>
+          <li><span class="check">✓</span><span>Run by us — no juggling sub-trades yourself</span></li>
+          <li><span class="check">✓</span><span>Workmanship guarantee on every job</span></li>
+        </ul>
+      </div>
+
+      <div class="scope-card featured">
+        <span class="scope-tag">Full project management</span>
+        <h3>Multiple services, one team.</h3>
+        <p>You're renovating before selling. You're rebuilding after a storm. You're buying a fixer-upper. We run every phase — design, permits, construction, inspections, listing, closing.</p>
+        <ul class="scope-list">
+          <li><span class="check">✓</span><span>One point of contact across all trades</span></li>
+          <li><span class="check">✓</span><span>One comprehensive proposal, phase-priced</span></li>
+          <li><span class="check">✓</span><span>Architects, engineers, contractors — all in-house</span></li>
+          <li><span class="check">✓</span><span>End-to-end accountability through closing</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONSULTATION FORM -->
+<section class="section" id="consult">
+  <div class="consult-grid">
+    <div class="consult-text">
+      <div class="section-eyebrow" style="text-align: left;">Free consultation</div>
+      <h2>Book your free walkthrough.</h2>
+      <p>Tell us about your project — even if you're not sure exactly what it needs yet. We'll come out, walk the property, and lay out your options. No fee, no pressure.</p>
+
+      <ul class="feature-list">
+        <li><span class="check">✓</span><span><span class="label">No-obligation, free.</span><span class="desc">No fee. No pressure to commit.</span></span></li>
+        <li><span class="check">✓</span><span><span class="label">Engineering eye included.</span><span class="desc">A licensed civil engineer assesses your project from day one.</span></span></li>
+        <li><span class="check">✓</span><span><span class="label">Clear written summary.</span><span class="desc">Multiple paths laid out in plain language so you can decide.</span></span></li>
+        <li><span class="check">✓</span><span><span class="label">Same firm for any next step.</span><span class="desc">If you move forward, you already know who's running it.</span></span></li>
+      </ul>
+    </div>
+
+    <div class="form-card">
+      <div class="form-card-header">
+        <h3>Book a free consultation</h3>
+        <div class="response-pill">Replies in 2 hr</div>
+      </div>
+
+      <form id="consultForm" onsubmit="handleSubmit(event)">
+        <div class="field-row">
+          <div class="field"><label>Name</label><input type="text" placeholder="Jane Smith" required></div>
+          <div class="field"><label>Phone</label><input type="tel" placeholder="(555) 123-4567" required></div>
+        </div>
+
+        <div class="field"><label>Property address</label><input type="text" placeholder="Street, City, State" required></div>
+
+        <div class="field">
+          <label>What's your project?</label>
+          <select required>
+            <option value="">Choose one…</option>
+            <option>Roofing — repair or replacement</option>
+            <option>Insurance claim — storm or hail</option>
+            <option>Foundation or structural concern</option>
+            <option>Renovation or remodel</option>
+            <option>Architecture or design</option>
+            <option>Selling my home</option>
+            <option>Buying a home — pre-purchase review</option>
+            <option>Custom build or new construction</option>
+            <option>Property tax protest or homestead filing</option>
+            <option>Multiple things — I need a plan</option>
+            <option>Not sure yet — I'd like advice</option>
+          </select>
+        </div>
+
+        <div class="field"><label>Project details (optional)</label><textarea placeholder="Timeline, budget range, specific concerns, recent contractor quotes — anything that helps us prepare."></textarea></div>
+
+        <div class="field">
+          <label>Photos (optional)</label>
+          <div class="photo-upload" onclick="simulateUpload()">
+            <svg class="photo-upload-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="8" width="24" height="18" rx="2"/>
+              <circle cx="16" cy="17" r="5"/>
+              <path d="M11 8 L13 5 L19 5 L21 8"/>
+            </svg>
+            <h5>Add photos</h5>
+            <p>Up to 6 photos help us prepare for the walkthrough</p>
+          </div>
+          <div class="photo-previews" id="previews"></div>
+        </div>
+
+        <button type="submit" class="form-submit">Request free consultation</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="stats-grid">
+    <div><div class="stat-num">1,200+</div><div class="stat-label">Projects managed</div></div>
+    <div><div class="stat-num">4.9</div><div class="stat-label">Average rating</div></div>
+    <div><div class="stat-num">2hr</div><div class="stat-label">Typical response time</div></div>
+    <div><div class="stat-num">100%</div><div class="stat-label">Family-owned, local</div></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+  <div class="section-inner" style="margin-bottom: 56px;">
+    <div class="section-eyebrow">From our clients</div>
+    <h2 class="section-title">Projects, completed.</h2>
+    <p class="section-subtitle" style="margin-bottom: 0;">Real reviews from homeowners across North Texas.</p>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">After the May hailstorm, three roofers ghosted me. Akram &amp; Co. came out the next morning, photographed everything, walked my adjuster through it, and managed the whole insurance process. New roof in 8 days — and I never had to chase anyone.</p>
+      <div class="review-author">
+        <div class="author-avatar">M</div>
+        <div class="author-info"><div class="name">Marcus T.</div><div class="meta">North Richland Hills · Insurance claim</div></div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">We were going to drop $25k on foundation piers. They walked the house, said it was actually a drainage issue, and fixed it for a fraction of the cost. Honest people who know what they're doing are rare in this business.</p>
+      <div class="review-author">
+        <div class="author-avatar">S</div>
+        <div class="author-info"><div class="name">Sarah L.</div><div class="meta">Keller · Engineering inspection</div></div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">They renovated and listed our parents' estate home. We never had to coordinate three contractors and a realtor. One team, one bill, one closing — and the house sold for $48k more than the as-is offers we got.</p>
+      <div class="review-author">
+        <div class="author-avatar">D</div>
+        <div class="author-info"><div class="name">David R.</div><div class="meta">Hurst · Renovation &amp; sale</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <h2>Stop chasing contractors. Start running projects.</h2>
+  <p>One firm. One number. One plan from start to finish.</p>
+  <a href="#consult" class="btn btn-primary">Book a free consultation</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo"><span class="logo-mark"></span> Akram &amp; Co.</a>
+        <p>End-to-end project management for North Texas homes — engineering, design, construction, and real estate, all under one name.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <a href="#services">Roofing</a>
+        <a href="#services">Insurance Claims</a>
+        <a href="#services">Foundation &amp; Structural</a>
+        <a href="#services">Renovations &amp; Remodels</a>
+        <a href="#services">Architecture &amp; Design</a>
+        <a href="#services">Real Estate</a>
+        <a href="#services">Pre-Purchase Inspections</a>
+        <a href="#services">Custom Builds</a>
+        <a href="#services">Property Tax Strategy</a>
+      </div>
+      <div class="footer-col">
+        <h5>Service Area</h5>
+        <a href="#">North Richland Hills</a>
+        <a href="#">Keller</a>
+        <a href="#">Hurst</a>
+        <a href="#">Grapevine</a>
+        <a href="#">Colleyville</a>
+        <a href="#">Southlake</a>
+        <a href="#">Bedford</a>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <a href="tel:5551234567">(555) 123-4567</a>
+        <a href="mailto:hi@akramandco.com">hi@akramandco.com</a>
+        <a href="#consult">Book a consultation</a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>© 2026 Akram &amp; Co. · TX Real Estate License #000000 · TX PE License #00000</span>
+      <span>Privacy · Terms</span>
+    </div>
+  </div>
+</footer>
+
+<!-- CHAT -->
+<div class="chat-widget">
+  <button class="chat-bubble" onclick="toggleChat()">
+    <span class="chat-dot"></span> Chat with us
+  </button>
+  <div class="chat-panel" id="chatPanel">
+    <div class="chat-header">
+      <div class="chat-avatar">A</div>
+      <div><div class="name">Akram &amp; Co. Assistant</div><div class="status">Typically replies in minutes</div></div>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="chat-msg bot">Hi — I'm the Akram &amp; Co. assistant. What's your project? Could be a roof, renovation, foundation question, home sale, property tax protest, or something you're not sure how to scope yet.</div>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="chatInput" placeholder="Type a message…" onkeypress="if(event.key==='Enter') sendChat()">
+      <button onclick="sendChat()">Send</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
